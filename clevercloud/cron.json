@@ -1,5 +1,5 @@
 [
-  "0 9 * * 1 $ROOT/mon-aide-cyber-api/src/infrastructure/taches/tacheExtractionCOT.sh",
   "CRON_TZ=Europe/Paris",
+  "0 10 * * 1 $ROOT/mon-aide-cyber-api/src/infrastructure/taches/tacheExtractionCOT.sh",
   "41 2 * * * $ROOT/mon-aide-cyber-api/src/infrastructure/taches/observatoirePousseNombreDeDiagnostics.sh"
 ]
