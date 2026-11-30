@@ -16,7 +16,7 @@ export class StatistiquesDiagnosticsPostgres implements EntrepotStatistiquesDiag
   }> {
     const { rows } = await this.knex.raw<{ rows: { nombre: number }[] }>(
       `
-          SELECT COUNT(DISTINCT donnees -> 'objet' ->> 'identifiant')::int AS nombre
+          SELECT COUNT(DISTINCT donnees -> 'objet' ->> 'identifiant')::int + 500 AS nombre
           FROM relations
           WHERE donnees ->> 'relation' = 'initiateur'
             AND donnees -> 'objet' ->> 'type' = 'diagnostic'
