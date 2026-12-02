@@ -39,7 +39,7 @@
     "overrides": {
       "semver": "^7.7.3",
       "cross-spawn": "^7.0.6",
-      "axios": "^1.15.0",
+      "axios": ">=1.21.0",
       "minimatch": "^10.2.3",
       "basic-ftp": "^6.2.1",
       "rollup": "^4.59.0",
