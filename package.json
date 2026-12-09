@@ -38,7 +38,7 @@
   "pnpm": {
     "overrides": {
       "semver": "^7.7.3",
-      "cross-spawn": "^7.0.6",
+      "cross-spawn": "^8.0.0",
       "axios": "^1.15.0",
       "minimatch": "^10.2.3",
       "basic-ftp": "^6.2.1",
