@@ -1,3 +1,4 @@
+import type { ComponentProps } from 'react';
 import { useDonneesSEO } from './hooks/useDonneesSEO.ts';
 import { liensMesServicesCyber } from './infrastructure/mes-services-cyber/liens.ts';
 import { EncartDiagnosticCyber } from './composants/landing/EncartDiagnosticCyber.tsx';
@@ -37,7 +38,7 @@ export const Accueil = () => {
     },
   ];
 
-  const etapesMarelle = [
+  const etapesMarelle: ComponentProps<'lab-anssi-marelle'>['etapesmarelle'] = [
     {
       titre: 'Vérifier votre éligibilité',
       description:
@@ -108,65 +109,63 @@ export const Accueil = () => {
       <lab-anssi-brique-hero
         titre="Mon​Aide​Cyber"
         soustitre="Des Aidants cyber mobilisés pour aider les entités publiques et privées à prendre leur cyberdépart !"
-        illustration={JSON.stringify({
+        illustration={{
           lien: '/images/illustration-dialogue-mac.svg',
           alt: '',
-        })}
-        actiongauche={JSON.stringify({
+        }}
+        actiongauche={{
           titre: 'Devenir Aidant cyber',
           lien: '/inscription',
-        })}
-        actiondroite={JSON.stringify({
+        }}
+        actiondroite={{
           titre: 'Bénéficier d‘un diagnostic cyber',
           lien: liensMesServicesCyber().cyberDepartAvecTracking,
           target: '_blank',
-        })}
+        }}
       ></lab-anssi-brique-hero>
 
-      <lab-anssi-carrousel-tuiles
-        tuiles={JSON.stringify(tuiles)}
-      ></lab-anssi-carrousel-tuiles>
+      <lab-anssi-carrousel-tuiles tuiles={tuiles}></lab-anssi-carrousel-tuiles>
 
       <EncartDiagnosticCyber />
 
       <lab-anssi-titre-multimedia
         titre="Découvrez MonAideCyber en vidéo"
-        multimedia={JSON.stringify({
+        multimedia={{
           imagedecouverture:
             '/images/video-presentation-mac/apercu-video-mon-aide-cyber.jpg',
           source:
             'https://ressources-mac.cellar-c2.services.clever-cloud.com/Video_MAC.mp4',
-        })}
+        }}
       ></lab-anssi-titre-multimedia>
 
       <lab-anssi-marelle
         titre="Comment réaliser des diagnostics cyber ?"
-        etapesmarelle={JSON.stringify(etapesMarelle)}
-        action={JSON.stringify({
+        etapesmarelle={etapesMarelle}
+        action={{
           titre: 'Devenir Aidant cyber',
           lien: '/inscription',
-        })}
+        }}
       ></lab-anssi-marelle>
 
       <lab-anssi-temoignages
         titre="Les témoignages de nos Aidants cyber"
-        temoignages={JSON.stringify(temoignages)}
+        temoignages={temoignages}
       ></lab-anssi-temoignages>
 
       <lab-anssi-brique-rejoindre-la-communaute
         titre="Rejoignez la communauté des Aidants cyber !"
-        raisons={JSON.stringify([
+        raisons={[
           'Échanger directement avec les autres Aidants cyber.',
           "Participer activement au développement du diagnostic cyber en nous partageant vos besoins et suggesions d'amélioration.",
-        ])}
-        illustration={JSON.stringify({
+        ]}
+        illustration={{
           lien: '/images/illustration-deux-personnes.svg',
           alt: '',
-        })}
-        action={JSON.stringify({
+        }}
+        action={{
           titre: 'Rejoindre la communauté',
           lien: 'https://tally.so/r/3EYlq2',
-        })}
+        }}
       ></lab-anssi-brique-rejoindre-la-communaute>
 
       <EncartRealiserDesDiagnosticsCyber />
