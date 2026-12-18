@@ -536,11 +536,13 @@ export const AfficheLesThematiques: Story = {
           )
         )
       ).toBeInTheDocument();
-      expect(await waitFor(() => canvas.getAllByRole('button').length)).toBe(5);
       await waitFor(() =>
         expect(
           canvas.queryByRole('button', { name: /thématique précédente/i })
         ).not.toBeInTheDocument()
+      );
+      await waitFor(() =>
+        expect(canvas.getAllByRole('button')).toHaveLength(5)
       );
       expect(
         await waitFor(() =>
