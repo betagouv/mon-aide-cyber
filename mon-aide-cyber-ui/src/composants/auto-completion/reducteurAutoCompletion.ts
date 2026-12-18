@@ -118,8 +118,10 @@ export const reducteurAutoCompletion = <T extends object | string>() => {
       case TypeActionAutoCompletion.SUGGESTION_CHOISIE: {
         const valeurSaisie = action.valeur;
         action.execute(valeurSaisie);
+        // eslint-disable-next-line @typescript-eslint/no-unused-vars
+        const { elementNavigationCourant, ...etatSansNavigationClavier } = etat;
         return {
-          ...etat,
+          ...etatSansNavigationClavier,
           valeurSaisie,
           suggestions: [],
           suggestionsVisibles: 'invisible',
