@@ -104,7 +104,6 @@ export const Header = ({
               <div className="fr-header__tools boutons-sans-fond visible-desktop">
                 <div className="flex justify-end items-center">
                   <div className="flex justify-center items-center">
-                    <lab-anssi-bouton-suite-cyber-navigation sourceUtm="MonAideCyber"></lab-anssi-bouton-suite-cyber-navigation>
                     {utilisateur ? (
                       <ComposantMenuUtilisateur utilisateur={utilisateur} />
                     ) : (
@@ -118,6 +117,7 @@ export const Header = ({
                         <SeConnecter />
                       </>
                     )}
+                    <lab-anssi-bouton-suite-cyber-navigation sourceUtm="MonAideCyber"></lab-anssi-bouton-suite-cyber-navigation>
                   </div>
                 </div>
               </div>
