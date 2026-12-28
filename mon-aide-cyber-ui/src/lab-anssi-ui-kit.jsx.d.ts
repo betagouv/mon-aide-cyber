@@ -16,8 +16,8 @@ type VideoLabAnssi = {
 };
 type TuileLabAnssi = {
   titre: string;
-  illustration: ImageLabAnssi;
-  contenu: string;
+  illustration?: ImageLabAnssi;
+  contenu?: string;
 };
 type EtapeMarelleLabAnssi = {
   titre: string;

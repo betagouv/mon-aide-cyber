@@ -13,28 +13,16 @@ export const Accueil = () => {
       titre: 'Un dispositif étatique',
       contenu:
         'MonAideCyber est proposé par l’Agence nationale de la sécurité des systèmes d’information.',
-      illustration: {
-        lien: '/images/icones/dispositif-etatique.svg',
-        alt: '',
-      },
     },
     {
       titre: 'Une communauté de confiance',
       contenu:
         'Les Aidants cyber sont issus de la sphère publique ou sont membres d’associations œuvrant pour un numérique de confiance.',
-      illustration: {
-        lien: '/images/icones/communaute.svg',
-        alt: '',
-      },
     },
     {
       titre: 'Au service de l’intérêt général',
       contenu:
         'Le diagnostic cyber aide les entités qui souhaitent se protéger contre les cyberattaques et passer à l’action.',
-      illustration: {
-        lien: '/images/icones/interet-general.svg',
-        alt: '',
-      },
     },
   ];
 
@@ -63,7 +51,7 @@ export const Accueil = () => {
     },
     {
       titre: 'Rejoindre la communauté des Aidants cyber',
-      description: 'Echangez avec tous les les Aidants cyber sur Tchap !',
+      description: 'Échangez avec tous les Aidants cyber sur Tchap\u00a0!',
       lien: {
         href: 'https://tally.so/r/3EYlq2',
         texte: 'Rejoindre la communauté',
