@@ -2,12 +2,13 @@
 - const size = 1200;
 - const height = 1200
 - const tailleRadar = 550
+- const nombreSecteurs = values.length
 
 svg(viewbox=`-600 -600 ${size} ${height}` class="indicateur-polaire")
   - const polaireVersCartesien = (r, theta) => ({x: r * Math.cos(theta),y: r * Math.sin(theta)})
-  - const calculeAngleAIndex = index => (index * 2 * Math.PI) / 6 - Math.PI / 2;
+  - const calculeAngleAIndex = index => (index * 2 * Math.PI) / nombreSecteurs - Math.PI / 2;
   -
-    const pointsDuPolygone = new Array(6).fill(0).map((_, index) => {
+    const pointsDuPolygone = new Array(nombreSecteurs).fill(0).map((_, index) => {
       const valeur = values[index];
       const r = ((valeur || 0) / 5) * tailleRadar;
       const theta = calculeAngleAIndex(index);
@@ -18,7 +19,7 @@ svg(viewbox=`-600 -600 ${size} ${height}` class="indicateur-polaire")
     });
   each chemin, i in pointsDuPolygone
     path(d=chemin fill-opacity="0.7" fill=colors[i] )
-  each index in new Array(6).fill(0).map((_, index) => index)
+  each index in new Array(nombreSecteurs).fill(0).map((_, index) => index)
     - const theta = calculeAngleAIndex(index);
     - const thetaSuivant = calculeAngleAIndex(index + 1);
     - const coordonnees = polaireVersCartesien(tailleRadar, theta)
