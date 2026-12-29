@@ -56,7 +56,7 @@ importers:
         version: 5.1.2(vitest@5.1.2)
       globals:
         specifier: ^17.4.0
-        version: 17.15.0
+        version: 17.15.1
       jiti:
         specifier: ^2.6.1
         version: 2.7.0
@@ -74,7 +74,7 @@ importers:
     dependencies:
       '@lab-anssi/lib':
         specifier: ^3.0.0
-        version: 3.3.1(express@5.3.0)
+        version: 3.3.2(express@5.3.0)
       '@sentry/node':
         specifier: ^11.0.0
         version: 11.28.0(rollup@4.68.2)
@@ -1056,8 +1056,8 @@ packages:
   '@keyv/serialize@1.1.1':
     resolution: {integrity: sha512-dXn3FZhPv0US+7dtJsIi2R+c7qWYiReoEh5zUntWCf4oSpMNib8FDhSoed6m3QyZdx5hK7iLFkYk3rNxwt8vTA==}
 
-  '@lab-anssi/lib@3.3.1':
-    resolution: {integrity: sha512-As86TqeXBIy+gCWCqGqWXQQKdJvAEXFA8M1/VTZidfCwD/uQv+mul7Agw5Aj24w9aCzhNxdFzIq9NzF5rnykZg==}
+  '@lab-anssi/lib@3.3.2':
+    resolution: {integrity: sha512-ryUyIZMBAkBCqHoaiGB5PZEAKXbvOb+ha9LA65a7jxViF5Qjy2XGHAtEExct2xWGPhuDnzUIrrlbTNdRX2skgQ==}
     peerDependencies:
       '@axe-core/playwright': '>=4.10.0'
       '@playwright/test': '>=1.50.0'
@@ -3977,8 +3977,8 @@ packages:
     resolution: {integrity: sha512-oahGvuMGQlPw/ivIYBjVSrWAfWLBeku5tpPE2fOPLi+WHffIWbuh2tCjhyQhTBPMf5E9jDEH4FOmTYgYwbKwtQ==}
     engines: {node: '>=18'}
 
-  globals@17.15.0:
-    resolution: {integrity: sha512-OyBOdPnzu9B2lFpums9/4wcyNHx4haAxY2X5PgO9LqCvXJgKYMMr/1y4TU7om/vTy4eYqRsVes1ZTJEJYKap8Q==}
+  globals@17.15.1:
+    resolution: {integrity: sha512-F38EYmQkyFjZRJYF47oJBW7OrGX7bwqDeMJVty5FjcsaP7yxt32w+cx+4unNrLBwfkGTiyDu1S+cHj+/ZL+7gQ==}
     engines: {node: '>=18'}
 
   globalthis@1.0.4:
@@ -4072,8 +4072,8 @@ packages:
     resolution: {integrity: sha512-oWv4T4yJ52iKrufjnyZPkrN0CH3QnrUqdB6In1g5Fe1mia8GmF36gnfNySxoZtxD5+NmYw1EElVXiBk93UeskA==}
     engines: {node: '>=12'}
 
-  html-entities@2.6.0:
-    resolution: {integrity: sha512-kig+rMn/QOVRvr7c86gQ8lWXq+Hkv6CbAH1hLu+RG338StTpE8Z0b44SDVaqVu7HGKf27frdmUYEs9hTUX/cLQ==}
+  html-entities@2.6.1:
+    resolution: {integrity: sha512-mmxyZh6DfbtWaS80qiA4FmM74U9SxM72m/MYy27Dz4B/VL2vQ+vIf732aolGGUAlkFlz+yG5YGueGwObLRI06w==}
 
   html-escaper@2.0.2:
     resolution: {integrity: sha512-H2iMtd0I4Mt5eYiapRdIDjp+XzelXQ0tFE4JS7YFwFevXXMmOp9myNrUvCg0D6ws8iqkRPBfKHgbwig1SmlLfg==}
@@ -4685,8 +4685,8 @@ packages:
       tedious:
         optional: true
 
-  launder@1.7.2:
-    resolution: {integrity: sha512-DLg3HPnHUfBi5/MxMLmJD12dmlMpFEC2HgMW6vkZ/9JR0RU00kXoRGvDxAvFmdO0o610OA77i4FgNTLucmhDVg==}
+  launder@1.7.3:
+    resolution: {integrity: sha512-kE4KCI7mOKfeDxgKVX6UqQPvl23sh2cUNiLi6L/9pmUvYn7TzyjahFfzcVWKhasGk/qU93fXmUZCU0Bg3kYYWw==}
 
   lazystream@1.0.1:
     resolution: {integrity: sha512-b94GiNHQNy6JNTrt5w6zNyffMrNkXZb3KTkCZJb2V1xaEGCk093vkZ2jk3tpaeP33/OiXC+WvK9AxUebnf5nbw==}
@@ -7452,14 +7452,14 @@ snapshots:
 
   '@keyv/serialize@1.1.1': {}
 
-  '@lab-anssi/lib@3.3.1(express@5.3.0)':
+  '@lab-anssi/lib@3.3.2(express@5.3.0)':
     dependencies:
       axios: 1.22.0
       express: 5.3.0
       express-ipfilter: 1.4.0
       express-rate-limit: 8.7.6(express@5.3.0)
       forwarded-parse: 2.1.2
-      html-entities: 2.6.0
+      html-entities: 2.6.1
       marked: 13.0.3
       sanitize-html: 2.18.2
     transitivePeerDependencies:
@@ -10307,7 +10307,7 @@ snapshots:
 
   globals@14.0.0: {}
 
-  globals@17.15.0: {}
+  globals@17.15.1: {}
 
   globalthis@1.0.4:
     dependencies:
@@ -10407,7 +10407,7 @@ snapshots:
     dependencies:
       whatwg-encoding: 2.0.0
 
-  html-entities@2.6.0: {}
+  html-entities@2.6.1: {}
 
   html-escaper@2.0.2: {}
 
@@ -11261,7 +11261,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  launder@1.7.2:
+  launder@1.7.3:
     dependencies:
       dayjs: 1.11.23
 
@@ -12376,7 +12376,7 @@ snapshots:
       escape-string-regexp: 4.0.0
       htmlparser2: 12.0.0
       is-plain-object: 5.1.0
-      launder: 1.7.2
+      launder: 1.7.3
       parse-srcset: 1.0.2
       postcss: 8.5.35
 
