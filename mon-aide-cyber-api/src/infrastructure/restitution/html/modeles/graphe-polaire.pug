@@ -1,4 +1,4 @@
-- const valueMax = 5
+- const graduations = 6
 - const size = 1200;
 - const height = 1200
 - const tailleRadar = 550
@@ -24,12 +24,12 @@ svg(viewbox=`-600 -600 ${size} ${height}` class="indicateur-polaire")
     - const thetaSuivant = calculeAngleAIndex(index + 1);
     - const coordonnees = polaireVersCartesien(tailleRadar, theta)
     line(x1="0" y1="0" x2=coordonnees.x y2=coordonnees.y stroke="#ddd" stroke-width=3)
-    each index2 in new Array(6).fill(0).map((_, index) => index)
+    each index2 in new Array(graduations).fill(0).map((_, index) => index)
       - const decalage = (tailleRadar / 5) * index2
       - const coordonneesActuelles = polaireVersCartesien(decalage, theta)
       - const coordonneesSuivantes = polaireVersCartesien(decalage,thetaSuivant)
       line(x1=coordonneesActuelles.x y1=coordonneesActuelles.y x2=coordonneesSuivantes.x y2=coordonneesSuivantes.y stroke="#ddd" stroke-width=3 )
-  each index in new Array(6).fill(0).map((_, index) => index)
+  each index in new Array(graduations).fill(0).map((_, index) => index)
     if index !== 0
       - const r = (tailleRadar / 5) * index
       - const y = -r * Math.sin(Math.PI / 2)
